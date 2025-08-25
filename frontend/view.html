@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIMS - View Students</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="fetchStudents()">
+
+  <header>
+    <h1>Student Information Management System</h1>
+    <p>All Student Records</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="add.html">Add Student</a>
+    <a href="view.html">View Students</a>
+    <a href="edit.html">Edit/Delete</a>
+  </nav>
+
+  <div class="container">
+    <div class="card">
+      <h2>All Students</h2>
+      <table id="studentsTable">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Semester</th>
+            <th>Batch</th>
+            <th>Course Code</th>
+            <th>Course Name</th>
+            <th>CGPA</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Student Information Management System | All Rights Reserved</p>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

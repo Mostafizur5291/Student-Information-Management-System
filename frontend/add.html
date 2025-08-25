@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIMS - Add Student</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Student Information Management System</h1>
+    <p>Add New Students</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="add.html">Add Student</a>
+    <a href="view.html">View Students</a>
+    <a href="edit.html">Edit/Delete</a>
+  </nav>
+
+  <div class="container">
+    <div class="card">
+      <h2>Add New Student</h2>
+      <input type="text" id="name" placeholder="Name"><br>
+      <input type="text" id="semister" placeholder="Semester"><br>
+      <input type="text" id="batch" placeholder="Batch"><br>
+      <input type="text" id="courseCode" placeholder="Course Code"><br>
+      <input type="text" id="courseName" placeholder="Course Name"><br>
+      <input type="number" id="cgpa" step="0.01" placeholder="CGPA"><br>
+      <button onclick="addStudent()">Add Student</button>
+      <p id="addMsg"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Student Information Management System | All Rights Reserved</p>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

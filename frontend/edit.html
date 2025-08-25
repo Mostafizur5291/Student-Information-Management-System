@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIMS - Edit/Delete Student</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Student Information Management System</h1>
+    <p>Edit or Delete Student Records</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="add.html">Add Student</a>
+    <a href="view.html">View Students</a>
+    <a href="edit.html">Edit/Delete</a>
+  </nav>
+
+  <div class="container">
+    <div class="card">
+      <h2>Find Student by ID</h2>
+      <input type="text" id="searchId" placeholder="Enter Student ID">
+      <button onclick="findStudent()">Search</button>
+      <p id="searchMsg"></p>
+    </div>
+
+    <div id="editSection" class="card" style="display:none;">
+      <h2>Edit Student Details</h2>
+      <input type="text" id="editName" placeholder="Name"><br>
+      <input type="text" id="editSemister" placeholder="Semester"><br>
+      <input type="text" id="editBatch" placeholder="Batch"><br>   
+      <input type="text" id="editCourseCode" placeholder="Course Code"><br>   
+      <input type="text" id="editCourseName" placeholder="Course Name"><br>   
+      <input type="number" id="editCgpa" step="0.01" placeholder="CGPA"><br>
+      <button onclick="updateStudent()">Update Student</button>
+      <button onclick="deleteStudent()" style="background:red;">Delete Student</button>
+      <p id="editMsg"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Student Information Management System | All Rights Reserved</p>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
